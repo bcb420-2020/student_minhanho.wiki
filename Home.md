@@ -1,0 +1,15 @@
+## Table of Contents
+
+* [My Info](#my-info)
+* [Journal Entries](#journal-entries)
+* [Insights](#insights)
+
+## My Info
+* **Name:** Minh An Ho
+* **GitHub Handle:** minhanho
+* **Link to Course Repo:** [Minh An's Repo](https://github.com/bcb420-2020/student_minhanho)
+
+## Journal Entries
+* [Journal Entry #1: Initial Set-Up](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%231:-Initial-Setup)
+
+## Insights
