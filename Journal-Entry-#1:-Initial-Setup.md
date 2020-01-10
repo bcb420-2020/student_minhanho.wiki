@@ -14,14 +14,23 @@ _(Time taken doesn't account for breaks between)_
 * Finish my first journal (doing this was we speak)
 * Download and install Docker
     * Tinker with Docker
-    * Create a new image and container from the BCB420 Dockerfile
+    * Create a new image and container from the [BCB420 Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile)
 
 ### Progress
-* Added my Github wiki and repository link to the Student page [here](https://github.com/bcb420-2020/Student_Wiki/wiki)
+* Created my Github wiki main page in my designated BCB420 repository
+    * Added the basic information based on the [Example Student wiki](https://github.com/bcb420-2020/ExampleStudent/wiki)
+        * Looked at a few other students' wiki pages to get a feel of using Github wiki format
+        * This is not the exact same as MediaWiki (like in BCH441) but not too time consuming to set up
+    * Added my Github wiki and repository link to the Student page [here](https://github.com/bcb420-2020/Student_Wiki/wiki)
 * Went to the [Docker webpage](https://hub.docker.com/)
     * Created user
     * Downloaded Docker for Desktop
+* Git cloned [BCB420 General Course Info repository](https://github.com/bcb420-2020/General_Course_Info) to have a local copy of the [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile)
+* Created Docker image of Dockerfile
+* Created Docker container of Dockerfile
 
 ### Conclusion and Outlook
 * Learned to work with Docker
+    * I need to read and work with further examples to really see the functionality and advantages of Docker (though this is likely a course requirement?)
 * First journal entry completed
+* **Up Next:** Reviewing Basic course prep, R basics and Bioinformatics basics for the mock quiz
