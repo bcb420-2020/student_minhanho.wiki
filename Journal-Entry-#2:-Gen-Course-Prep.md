@@ -11,7 +11,8 @@ _(Time taken doesn't account for breaks between)_
 
 ### Objective
 * Review general course prep (i.e. Journals, Wiki, etc.)
-* _NOTE:_ I was in the BCH441 session last semester, thus a lot of this is review and will be skimmed
+
+_NOTE:_ I was in the BCH441 session last semester, thus a lot of this is review and will be skimmed
 
 ### Progress
 #### 1) Wiki Editing
