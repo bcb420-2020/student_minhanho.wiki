@@ -28,9 +28,11 @@ _(Time taken doesn't account for breaks between)_
 * Created a BCB420 directory in my own local machine
 * Git cloned [BCB420 General Course Info repository](https://github.com/bcb420-2020/General_Course_Info) to have a local copy of the [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile) in the created directory
     * Navigated into local repo directory
+    * Read over [this](https://codefresh.io/docker-tutorial/build-docker-image-dockerfiles/) tutorial/webpage, then:
     * Created Docker image of Dockerfile using `docker build ./`
         * This returned `The command '/bin/sh -c install2.r     -d TRUE -e     -r "https://cran.rstudio.com"     -r "http://www.bioconductor.org/packages/release/bioc"     TCGAbiolinks     RTCGAToolbox' returned a non-zero code: 1`, unsure why
         * But this did create a Docker image (?)
+    * Read this documentation https://docs.docker.com/engine/reference/commandline/create/, then:
     * Created Docker container of Dockerfile using `docker create --name myConTest -p 87:87 bioconductor/release_core2:R3.6.0_Bioc3.9`
 
 ### Conclusion and Outlook
