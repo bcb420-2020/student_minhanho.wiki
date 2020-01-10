@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## Initial Set-Up
-Time estimated: 2h - Time taken: ?h - Date started: 2020-01-09 - Date completed: 2020-01-09
+Time estimated: 2h - Time taken: 6h - Date started: 2020-01-09 - Date completed: 2020-01-09
 
 _(Time taken doesn't account for breaks between)_
 
@@ -25,12 +25,17 @@ _(Time taken doesn't account for breaks between)_
 * Went to the [Docker webpage](https://hub.docker.com/)
     * Created user
     * Downloaded Docker for Desktop
-* Git cloned [BCB420 General Course Info repository](https://github.com/bcb420-2020/General_Course_Info) to have a local copy of the [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile)
-* Created Docker image of Dockerfile
-* Created Docker container of Dockerfile
+* Created a BCB420 directory in my own local machine
+* Git cloned [BCB420 General Course Info repository](https://github.com/bcb420-2020/General_Course_Info) to have a local copy of the [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile) in the created directory
+    * Navigated into local repo directory
+    * Created Docker image of Dockerfile using `docker build ./`
+        * This returned `The command '/bin/sh -c install2.r     -d TRUE -e     -r "https://cran.rstudio.com"     -r "http://www.bioconductor.org/packages/release/bioc"     TCGAbiolinks     RTCGAToolbox' returned a non-zero code: 1`, unsure why
+        * But this did create a Docker image (?)
+    * Created Docker container of Dockerfile using `docker create --name myConTest -p 87:87 bioconductor/release_core2:R3.6.0_Bioc3.9`
 
 ### Conclusion and Outlook
 * Learned to work with Docker
     * I need to read and work with further examples to really see the functionality and advantages of Docker (though this is likely a course requirement?)
+    * Though I created a Docker image and container I don't know exactly how to use this
 * First journal entry completed
 * **Up Next:** Reviewing Basic course prep, R basics and Bioinformatics basics for the mock quiz
