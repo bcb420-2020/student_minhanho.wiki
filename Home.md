@@ -11,5 +11,6 @@
 
 ## Journal Entries
 * [Journal Entry #1: Initial Set-Up](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%231:-Initial-Setup)
+* [Journal Entry #2: General Course Prep](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%231:-Gen-Course-Prep)
 
 ## Insights
