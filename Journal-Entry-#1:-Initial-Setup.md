@@ -36,6 +36,6 @@ _(Time taken doesn't account for breaks between)_
 ### Conclusion and Outlook
 * Learned to work with Docker
     * I need to read and work with further examples to really see the functionality and advantages of Docker (though this is likely a course requirement?)
-    * Though I created a Docker image and container I don't know exactly how to use this
+    * Though I created a Docker image and container I don't know exactly how to use Docker
 * First journal entry completed
 * **Up Next:** Reviewing Basic course prep, R basics and Bioinformatics basics for the mock quiz
