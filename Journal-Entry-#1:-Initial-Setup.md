@@ -11,7 +11,7 @@ _(Time taken doesn't account for breaks between)_
 
 ### Objective
 * Setup my Student Wiki
-* Finish my first journal (doing this was we speak)
+* Finish my first journal (doing this as we speak)
 * Download and install Docker
     * Tinker with Docker
     * Create a new image and container from the [BCB420 Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile)
