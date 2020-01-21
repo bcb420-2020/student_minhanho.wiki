@@ -95,7 +95,7 @@ example <- 1
 **Task 5** <br>
 * _Backup your hard-drive now._ <br> I backed up my hard-drive on an external harddrive before this semester bega, so I'll skip this step
 
-**Task 6** <br>
+**Task 6** 
 * _Use this Google [Search](https://www.google.ca/search?q=backup+options&num=20&tbs=qdr:y) for links to recent articles about backup options._
 * _Read a few articles that are relevant for your computer._
 * _Decide on a backup strategy for your computer._
@@ -104,7 +104,6 @@ example <- 1
 * _Backup your computer._
 * _Delete your test file._
 * _Recreate the file from your last backup._
-
 * Skipped the above task as I have a back-up strategy, I use a mixture of Dropbox and external hard drives. Any material for the current semester is kept in my Dropbox and moved to my local drive in the next semester, older semesters' work gets deleted after added to the external hard drive
 
 #### 6) Netiquette
