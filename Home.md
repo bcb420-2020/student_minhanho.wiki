@@ -14,3 +14,4 @@
 * [Journal Entry #2: General Course Prep](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%232:-General-Course-Prep)
 
 ## Insights
+[Insights Page](https://github.com/bcb420-2020/student_minhanho/wiki/Insights)
