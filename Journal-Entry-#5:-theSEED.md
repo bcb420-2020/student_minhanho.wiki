@@ -9,6 +9,7 @@ Time estimated: 2h - Time taken: ?h - Date started: 2020-02-08 - Date completed:
 
 ### Objective
 
+The webpage for theSEED can be found [here](https://pubseed.theseed.org/)
 
 ### Progress
 
