@@ -18,7 +18,7 @@ Time estimated: 2h - Time taken: ?h - Date started: 2020-02-08 - Date completed:
 
 **Where can I find this data? (link to the download web address or ftp site or publication where it can be found)**
 
-The webpage for the SEED database can be found [here](https://pubseed.theseed.org/)
+The webpage for the SEED can be found [here](https://theseed.org/wiki/Home_of_the_SEED). The database itself can be found [here](https://pubseed.theseed.org/)
 
 **How is the data formatted and released? Does it exist in some sort of standard file format?**
 
