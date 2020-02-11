@@ -53,4 +53,7 @@ The data is formatted in .csv, .tsv and .xml files for download.
 Depending on the desired annotation, there are different identifiers available. For Gene-Disease annotations, the identifiers include NCBI Gene identifier (Gene ID), MeSH or OMIM identifier (Disease ID), PubMed IDs. The other identifiers associated with the annotation types can be overviewed [here](http://ctdbase.org/downloads/).
 
 ### Conclusion and Outlook
-* 
+* Homework complete!
+* This is a different type of database/dataset than I'm used to
+    * There is a lot of associations/relationships information provided
+    * I can definitely see this dataset being useful in disease related analysis, so I'll remember this for future reference
