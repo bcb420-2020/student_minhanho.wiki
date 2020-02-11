@@ -21,7 +21,14 @@ The Comparative Toxicogenomics Database (CTD) curates data describing relationsh
 * Gene-disease associations
 * Chemical-phenotype associations
 
-["The major data types in CTD are: 1) nucleotide and protein sequences, 2) reference publications, 3) curated genes, 4) Gene Sets (sets of curated genes), 5) a hierarchical vocabulary of chemicals, 6) Gene Ontology terms (hierarchical vocabulary of biological processes, cellular components, and molecular functions), and 7) organism taxonomy."](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1586110/)
+["The major data types in CTD are:"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1586110/)
+1. Nucleotide and protein sequences
+2. Reference publications
+3. Curated genes
+4. Gene Sets (sets of curated genes)
+5. A hierarchical vocabulary of chemicals
+6. Gene Ontology terms (hierarchical vocabulary of biological processes, cellular components, and molecular functions)
+7. Organism taxonomy
 
 **When and where was it published? Was it published?**
 
