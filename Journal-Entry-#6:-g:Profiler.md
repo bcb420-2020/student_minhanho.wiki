@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## g:Profiler
-Time estimated: 2h - Time taken: ? h - Date started: 2020-02-23 - Date completed: 2020-02-??
+Time estimated: 2h - Time taken: 2.5 h - Date started: 2020-02-23 - Date completed: 2020-02-23
 
 ### Objective
 * Query a gene list in g:Profiler and observe and analyze the returned results
@@ -47,9 +47,14 @@ Yes. The top results change to:
 
 **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
-??
+According to [(Koshiyama, 2017)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5373021/) "The Cancer Genome Atlas (TCGA) project have revealed that high-grade serous carcinoma can be classified into one of four gene expression subtypes: mesenchymal, immunoreactive, proliferative, and differentiated."
+
+Based on the top terms returned by the specified data sources, it seems like that immunoreactive is the most applicable.
 
 **_Bonus_: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?**
 
+May come back to this.
+
 ### Conclusion and Outlook
+* Homework finished!
 * 
