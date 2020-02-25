@@ -57,4 +57,5 @@ May come back to this.
 
 ### Conclusion and Outlook
 * Homework finished!
-* 
+* g:Profiler is a **very** useful tool that I'll will likely use in the future
+    * Super clean and easy interface to navigate
