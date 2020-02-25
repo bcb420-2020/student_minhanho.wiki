@@ -16,6 +16,8 @@
 * [Journal Entry #4: Assignment 1](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%234:-Assignment-1)
 * [Journal Entry #5: CTD](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%235:-CTD)
 * [Journal Entry #6: g:Profiler](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%236:-g:Profiler)
+* [Journal Entry #7: Assignment 2](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%237:-Assignment-2)
+
 
 
 
