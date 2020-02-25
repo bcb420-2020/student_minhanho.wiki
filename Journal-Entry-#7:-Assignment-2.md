@@ -4,7 +4,7 @@
     * [Progress](#progress)
     * [Conclusion and Outlook](#conclusion)
 
-## g:Profiler
+## Assignment 2
 Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date completed: 2020-02-??
 
 ### Objective
