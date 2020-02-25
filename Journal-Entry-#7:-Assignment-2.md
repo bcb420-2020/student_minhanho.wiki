@@ -8,10 +8,14 @@
 Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date completed: 2020-02-??
 
 ### Objective
-* 
+* Rank differential expression of genes from my chosen dataset and highlight themes that can be observed
+* Hand-in an HTML file of the assignment
+* Update my Github with the associated Assignment 2 files
 
 ### Progress
-*
+* Started the bare bones version of my R Markdown so I can fill in as I go
+    * Just outlined things like the required questions to answer as well as placeholders for a brief summary of the dataset and previous findings/procedures from Assignment 1
+* Read over the associated publication of my chosen dataset again
 
 ### Conclusion and Outlook
 * 
