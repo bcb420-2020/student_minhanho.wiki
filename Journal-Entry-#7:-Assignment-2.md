@@ -9,6 +9,7 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
 
 ### Objective
 * Rank differential expression of genes from my chosen dataset and highlight themes that can be observed
+* Use docker to ensure that the notebook will compile
 * Hand-in an HTML file of the assignment
 * Update my Github with the associated Assignment 2 files
 
