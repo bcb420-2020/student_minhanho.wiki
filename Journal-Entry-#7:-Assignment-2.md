@@ -18,6 +18,9 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
 * Started the bare bones version of my R Markdown so I can fill in as I go
     * Just outlined things like the required questions to answer as well as placeholders for a brief summary of the dataset and previous findings/procedures from Assignment 1
 * Read over the associated publication of my chosen dataset again
+    * A note to self: add  http://myaccess.library.utoronto.ca/login?url= to paper url to have off campus access
+* Added a table of contents
+    * Easier than I thought, just add `toc: true` in the R Markdown documentation within the `output: html_document:` section
 
 ### Conclusion and Outlook
 * 
