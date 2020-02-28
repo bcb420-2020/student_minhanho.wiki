@@ -30,6 +30,8 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
     * Originally I intended to keep solely the text and the plots, however this changed the format of the output and plots were in-line with text
     * Making the assumption that it is not ideal to update the a1 Markdown file that already exists in the github repo as well as realizing that some of the text relies on code output/results, I decided to keep all of the contents of Assignment 1 in the Assignment 2 markdown
         * This is made distinct from the Assignment 2 contents with appropriate headers and can be quickly skipped using the toc if needed
+* Moving onto the bulk of the assignment...
+*
 
 
 ### Conclusion and Outlook
