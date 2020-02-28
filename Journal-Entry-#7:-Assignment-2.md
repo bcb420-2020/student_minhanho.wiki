@@ -25,6 +25,7 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
 * I realized that since this is a continuation of Assignment 1, we will need the data produced from this assessment, I'll have to figure out the best way to do this...
     * My initial thoughts are to load the processing code (excluding plots) from Assignment 1, without displaying script or results
     * According to the discussion board there is a way to "source your notebook from Assignment #1 in your notebook for Assignment#2 by specifying it as child document" so I'll be looking into that
+    * For future reference, this is the code block header(?) that allows you to do this `{r test-main, child = 'knitr-child.Rmd'}`
 
 ### Conclusion and Outlook
 * 
