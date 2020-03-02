@@ -34,6 +34,8 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
 * Noticed I had a chunk of code that I forgot to remove from A1 (sample set creation)
     * So I added the chunk of code to recreate the sample set version I want/need
 * I was too reliant on lecture code that I didn't notice that I only used a fraction the columns in my dataframe to make the expressionMatrix - took me a while to realize why the following lines wouldn't run! Rookie mistake
+* Made another mistake where I didn't account for where the ENSEMBL ids were stored in my own dataframe compared to the one used in lecture, which resulted in a lack of hgnc symbols in the output hits, but this was fixed
+* 
 
 ### Conclusion and Outlook
 * 
