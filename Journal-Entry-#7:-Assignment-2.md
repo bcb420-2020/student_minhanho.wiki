@@ -31,7 +31,8 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
     * Making the assumption that it is not ideal to update the a1 Markdown file that already exists in the github repo as well as realizing that some of the text relies on code output/results, I decided to keep all of the contents of Assignment 1 in the Assignment 2 markdown
         * This is made distinct from the Assignment 2 contents with appropriate headers and can be quickly skipped using the toc if needed
 * Moving onto the bulk of the assignment...
-*
+* Noticed I had a chunk of code that I forgot to remove from A1 (sample set creation)
+    * So I added the chunk of code to recreate the sample set version I want/need
 
 
 ### Conclusion and Outlook
