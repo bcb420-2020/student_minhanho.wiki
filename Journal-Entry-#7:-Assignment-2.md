@@ -33,7 +33,7 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
 * Moving onto the bulk of the assignment...
 * Noticed I had a chunk of code that I forgot to remove from A1 (sample set creation)
     * So I added the chunk of code to recreate the sample set version I want/need
-
+* I was too reliant on lecture code that I didn't notice that I only used a fraction the columns in my dataframe to make the expressionMatrix - took me a while to realize why the following lines wouldn't run! Rookie mistake
 
 ### Conclusion and Outlook
 * 
