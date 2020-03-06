@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## Assignment 2
-Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date completed: 2020-02-??
+Time estimated: 10h - Time taken: 20 h - Date started: 2020-02-24 - Date completed: 2020-03-06
 
 ### Objective
 * Rank differential expression of genes from my chosen dataset and highlight themes that can be observed
@@ -35,6 +35,12 @@ Time estimated: 10h - Time taken: ?? h - Date started: 2020-02-24 - Date complet
     * So I added the chunk of code to recreate the sample set version I want/need
 * I was too reliant on lecture code that I didn't notice that I only used a fraction the columns in my dataframe to make the expressionMatrix - took me a while to realize why the following lines wouldn't run! Rookie mistake
 * Made another mistake where I didn't account for where the ENSEMBL ids were stored in my own dataframe compared to the one used in lecture, which resulted in a lack of hgnc symbols in the output hits, but this was fixed
+* Retrieving the differentially expressed genes was a bit difficult at first, I had a lot of instances/attempts where the corrections produced no genes
+    * I realized that it was directly a result of how the sample conditions needed to be observed and structured for the model design
+    * The paper used a " two-way ANOVA examining the interaction between time (Pre vs. Post) and age (Young vs. Old)" which therefore meant that I needed to adjust the model design and coefficients in the differential expression models
+    * Alas I got the result I wanted, but there was a pretty substantial difference between the limma and quai methods, so I chose the limma results as it seemed to align best with the results of the paper and more refined (less genes)
+* The volcano plot also took a while to figure out, I'm not convinced I can with 100% confidence interpret the plot
+    * I think with better understanding of the concepts I am trying to display the plot could look much better (i.e. colouring, labelling, etc.)
 * 
 
 ### Conclusion and Outlook
