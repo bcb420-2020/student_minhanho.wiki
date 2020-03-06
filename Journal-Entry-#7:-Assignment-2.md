@@ -42,7 +42,6 @@ Time estimated: 10h - Time taken: 20 h - Date started: 2020-02-24 - Date complet
     * Alas I got the result I wanted, but there was a pretty substantial difference between the limma and quai methods, so I chose the limma results as it seemed to align best with the results of the paper and more refined (less genes)
 * The volcano plot also took a while to figure out, I'm not convinced I can with 100% confidence interpret the plot
     * I think with better understanding of the concepts I am trying to display the plot could look much better (i.e. colouring, labelling, etc.)
-* 
 
 ### Conclusion and Outlook
 * Assignment 2 done!
