@@ -44,4 +44,4 @@ Time estimated: 10h - Time taken: 20 h - Date started: 2020-02-24 - Date complet
 * 
 
 ### Conclusion and Outlook
-* 
+* Assignment 2 done!
