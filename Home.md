@@ -19,9 +19,3 @@
 * [Journal Entry #7: Assignment 2](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%237:-Assignment-2)
 * [Journal Entry #8: GSEA](https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%238:-GSEA)
 
-
-
-
-
-## Insights
-[Insights Page](https://github.com/bcb420-2020/student_minhanho/wiki/Insights)
