@@ -52,6 +52,7 @@ The Mesenchymal enrichment results are under the first "Enrichment in phenotype:
 I based my estimates on information provided in the ["Interpreting GSEA Results"](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results) guide. The report for each subtype provides a "Leading Edge" attribute with tags, list and signal sub attributes. According to the guide mentioned, tags are "an indication of the percentage of genes contributing to the enrichment score", therefore, I took the given "size", which specifies total number of genes, and calculated the amount of these genes according to percentage provided in the "tags" attribute.
 
 "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION...": 193 x (0.57) = 110.01, therefore ~110 genes in the leading edge
+
 "HALLMARK_INTERFERON_ALPHA_RESPONSE...": 94 x (0.7) = 65.8, therefore ~66 genes in the leading edge
 
 **iii. What is the top gene associated with this geneset**
