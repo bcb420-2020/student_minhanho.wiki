@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## GSEA
-Time estimated: 2h - Time taken: 3 h - Date started: 2020-02-25 - Date completed: 2020-03-08
+Time estimated: 2h - Time taken: ? h - Date started: 2020-02-25 - Date completed: 2020-03-08
 
 ### Objective
 * Download required files (i.e. bader geneset collection and rank list)
