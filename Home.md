@@ -2,7 +2,6 @@
 
 * [My Info](#my-info)
 * [Journal Entries](#journal-entries)
-* [Insights](#insights)
 
 ## My Info
 * **Name:** Minh An Ho
