@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## GSEA
-Time estimated: 2h - Time taken: ? h - Date started: 2020-02-25 - Date completed: 2020-03-08
+Time estimated: 2h - Time taken: 3.5 h - Date started: 2020-02-25 - Date completed: 2020-03-08
 
 ### Objective
 * Download required files (i.e. bader geneset collection and rank list)
@@ -29,10 +29,9 @@ Time estimated: 2h - Time taken: ? h - Date started: 2020-02-25 - Date completed
 
 According to the [GSEA Preranked Guide](https://www.genepattern.org/modules/docs/GSEAPreranked/1) and also my own assumptions:
 
-* Number of Permutations: 
-* Collapse dataset: 
-* Max/Min Gene Set size:
-
+* Number of Permutations: I used the default of 1000 here, this value is used as the number of permutations in assessing the statistical significant; therefore likely the larger number of permutations results in better statistical accuracy
+* Collapse dataset: "No_Collapse" was used here as recommended based on the guide; otherwise you need to specify a chip file
+* Max/Min Gene Set size: We used a size of 15-200 here; similarly to the g:profiler analysis, refining the size allows us to have more feature specific results
 
 **2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?**
 
@@ -73,4 +72,6 @@ To get the top genes, after navigating to the "Detailed enrichment results in ht
 "HALLMARK_INTERFERON_ALPHA_RESPONSE...": PROCR
 
 ### Conclusion and Outlook
-* 
+* Homework done!
+* GSEA is a bit slow...perhaps running the software from the command line is easier as the GUI is quite laggy
+    * I'll try this soon! 
