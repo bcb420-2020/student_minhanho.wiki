@@ -5,10 +5,12 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## GSEA
-Time estimated: 2h - Time taken: ?? h - Date started: 2020-02-25 - Date completed: 2020-02-??
+Time estimated: 2h - Time taken: 3 h - Date started: 2020-02-25 - Date completed: 2020-03-08
 
 ### Objective
-* 
+* Download required files (i.e. bader geneset collection and rank list)
+* Download GSEA
+* Perform GSEA pre-ranked analysis using above files and [specified parameters](https://github.com/bcb420-2020/Student_Wiki/wiki#Homework_assignment__Due_March_102020)
 
 ### Progress
 
