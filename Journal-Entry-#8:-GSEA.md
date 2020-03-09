@@ -27,9 +27,16 @@ Time estimated: 2h - Time taken: ? h - Date started: 2020-02-25 - Date completed
 
 **1.Explain the reasons for using each of the above parameters.**
 
+According to the [GSEA Preranked Guide](https://www.genepattern.org/modules/docs/GSEAPreranked/1) and also my own assumptions:
+
+* Number of Permutations: 
+* Collapse dataset: 
+* Max/Min Gene Set size:
+
+
 **2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?**
 
-The Mesenchymal enrichment results are under the first "Enrichment in phenotype:..." header, and the Immunoreactive results are under the second.
+The Mesenchymal enrichment results are under the first "Enrichment in phenotype:..." header, and the Immunoreactive results are under the second. The top gene sets are assumed to be the first listed gene set in the "Detailed enrichment results in html format"
 
 * Mesenchymal sub type: "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION..."
 * Immunoreactive subtype: "HALLMARK_INTERFERON_ALPHA_RESPONSE..."
@@ -49,14 +56,21 @@ The Mesenchymal enrichment results are under the first "Enrichment in phenotype:
 * FDR:0.000
 
 **ii. How many genes in its leading edge?**
+
 I based my estimates on information provided in the ["Interpreting GSEA Results"](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results) guide. The report for each subtype provides a "Leading Edge" attribute with tags, list and signal sub attributes. According to the guide mentioned, tags are "an indication of the percentage of genes contributing to the enrichment score", therefore, I took the given "size", which specifies total number of genes, and calculated the amount of these genes according to percentage provided in the "tags" attribute.
 
-"HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION...": 193 x (0.57) = 110.01, therefore ~110 genes in the leading edge
+"HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION...": 
+* 193 x (0.57) = 110.01, therefore ~110 genes in the leading edge
 
-"HALLMARK_INTERFERON_ALPHA_RESPONSE...": 94 x (0.7) = 65.8, therefore ~66 genes in the leading edge
+"HALLMARK_INTERFERON_ALPHA_RESPONSE...": 
+* 94 x (0.7) = 65.8, therefore ~66 genes in the leading edge
 
 **iii. What is the top gene associated with this geneset**
+To get the top genes, after navigating to the "Detailed enrichment results in html format" pages, the "Details..." link of the top gene set are selected. The first gene listed under the "Probe" attribute is assumed to be the top gene.
 
+"HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION...": FBN1
+
+"HALLMARK_INTERFERON_ALPHA_RESPONSE...": PROCR
 
 ### Conclusion and Outlook
 * 
