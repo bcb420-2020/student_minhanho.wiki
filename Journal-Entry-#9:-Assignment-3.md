@@ -4,7 +4,7 @@
     * [Progress](#progress)
     * [Conclusion and Outlook](#conclusion)
 
-## GSEA
+## Assignment 3
 Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed: 2020-04-03 (?)
 
 ### Objective
