@@ -30,7 +30,9 @@ Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed
 * Cytoscape
     * Using the results from GSEA, I moved onto Cytoscape, and downloaded EnrichmentMap and AutoAnnotate (which took many clicks and attempts to download for some reason) Apps
     * EnrichmentMap created a HUGE network, so I just moved on
-    * 
+    * AutoAnnotate was used, I didn't feel like the cluster annotations were the most accurate
+        * Went back and tried a few different models for edgeR differential expression, one with "samples$time+samples$subject" and one with "samples$type" as well as changing the following coefficient for use of the "samples$type" model - I ended up using "samples$typeyoung_post" as the coefficients
+        * This gave better annotations and clusterings in the network
 * Docker to check everything is good to go
     * Actually started with this so I could see why my other assignments didn't compile appropriately
         * For now, what I THINK I should change is referencing the library with the <library>::<function> format each time I use a function that does not exist within the image.
