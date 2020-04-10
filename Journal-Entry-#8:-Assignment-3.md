@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion)
 
 ## Assignment 3
-Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed: 2020-04-03 (?)
+Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed: 2020-04-10 (?)
 
 ### Objective
 * Review A2 contents/feedback and adjust for A3 steps
@@ -17,6 +17,19 @@ Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed
 * And answer associated analysis questions
 
 ### Progress
+* Started with going back to A2 to fix up some mistakes
+    * Needed to choose a specific coefficient rather than perform ANOVA for applying models
+    * Also changed the method to edgeR as it is almost always more appropriate for RNAseq experiments
+    * RANKED the results, which I forgot to include in Assignment 2
+    * Saved these rankings to use with GSEA
+* GSEA
+    * Performed pre-ranked analysis
+        * Used the same gene set from the GSEA homework (from Bader lab)
+        * I noticed that I didn't include gene names in my ranking but instead used my ENSEMBL ids so went back to the code to fix that and recreate the rankings file
+        * For a while the analysis would error, but I just relaunched the GSEA application and - success!
+* Docker to check everything is good to go
+    * Actually started with this so I could see why my other assignments didn't compile appropriately
+        * For now, what I THINK I should change is referencing the library with the <library>::<function> format each time I use a function that does not exist within the image.
 
 ### Conclusion and Outlook
 
