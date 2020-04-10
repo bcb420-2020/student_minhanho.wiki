@@ -27,6 +27,10 @@ Time estimated: 76h - Time taken: ?? - Date started: 2020-03-24 - Date completed
         * Used the same gene set from the GSEA homework (from Bader lab)
         * I noticed that I didn't include gene names in my ranking but instead used my ENSEMBL ids so went back to the code to fix that and recreate the rankings file
         * For a while the analysis would error, but I just relaunched the GSEA application and - success!
+* Cytoscape
+    * Using the results from GSEA, I moved onto Cytoscape, and downloaded EnrichmentMap and AutoAnnotate (which took many clicks and attempts to download for some reason) Apps
+    * EnrichmentMap created a HUGE network, so I just moved on
+    * 
 * Docker to check everything is good to go
     * Actually started with this so I could see why my other assignments didn't compile appropriately
         * For now, what I THINK I should change is referencing the library with the <library>::<function> format each time I use a function that does not exist within the image.
